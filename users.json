@@ -1,0 +1,38 @@
+{
+  "admin": {
+    "password": "3e2998378ae347d6820272e62bca3ba52e557a4bc793325ee28f0cdc4c4c8b67",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796485651.4250107
+  },
+  "shakibislam": {
+    "password": "cb9eb17a06ddaac6a4e10fd658db1a4da78a018722bb6601c61cfb2cd096736f",
+    "is_admin": false,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3104483003",
+        "clan_id": "3104483003",
+        "count": 4,
+        "region": "BD",
+        "at": 1796485838.1085558
+      },
+      {
+        "guild_id": "3104483003",
+        "clan_id": "3104483003",
+        "count": 4,
+        "region": "BD",
+        "at": 1796485907.789846
+      }
+    ],
+    "created": 1796485651.6083093
+  },
+  "shakibislamh": {
+    "password": "cb9eb17a06ddaac6a4e10fd658db1a4da78a018722bb6601c61cfb2cd096736f",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1796487555.8474708
+  }
+}
